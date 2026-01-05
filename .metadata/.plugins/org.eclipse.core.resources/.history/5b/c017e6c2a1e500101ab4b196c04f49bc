@@ -1,0 +1,16 @@
+<html>
+<head>
+<title>Admin Login Page</title>
+</head>
+<body>
+<form action='adminhome' method='post'>
+Enter Email:<input type='email' name='email' placeholder='Enter Your Email'>
+<br/>
+Enter Password:<input type='password' name='password' placeholder='Entre your password'>
+<br/>
+<input type='submit' value='Login'>
+&nbsp;&nsbp;&nbsp;&nbsp;&nbsp;
+<input type='reset' value='Cancel'>
+</form>
+</body>
+</html>

@@ -1,0 +1,9 @@
+INDEX VERSION 1.134
+E:\Spring\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1136177899.index
+\Library_Management_System_JSP_Hibernate\src\main\java
+E:\Spring\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2925542007.index
+\library_management_system_using_jpa_servlet_hibernate\src\main\java
+E:\Spring\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\3604278721.index
+\library_management_system_using_jpa_servlet_hibernate\src\main\resources
+E:\Spring\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\510048188.index
+\Library_Management_System_JSP_Hibernate\src\main\java

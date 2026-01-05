@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectWizardLocationPage">
+		<list key="location">
+			<item value="E:\Spring\Bank_Management_System\src\main\java\com\bank\dto\CustomerDetails.java"/>
+			<item value="E:\Spring\Employee_Management_System_By_Using_Hibernate"/>
+			<item value="E:\Spring\Student_Management_System_By_Using_Hibernate\pom.xml"/>
+			<item value="E:\Spring\maven-project\src\main\java\com\sdet\App.java"/>
+			<item value="E:\Spring\FirstMaven\src\main\java\com\sdet\App.java"/>
+			<item value="E:\Spring\FirstMaven\pom.xml"/>
+			<item value="E:\Spring"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArchetypePage">
+		<item key="catalog" value="internal"/>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="Maven2ProjectWizardArchifactPage">
+		<list key="package">
+			<item value="org.jsp"/>
+			<item value="com"/>
+			<item value="com.Employee"/>
+		</list>
+		<list key="groupId">
+			<item value="org.jsp"/>
+			<item value="com"/>
+			<item value="com.Employee"/>
+		</list>
+		<list key="artifactId">
+			<item value="Student_Management_System_Hibernate"/>
+			<item value="library_management_system_using_jpa_servlet_hibernate"/>
+			<item value="Library_Management_System_JSP_Hibernate"/>
+			<item value="library_management_system"/>
+			<item value="User_Management_System_By_Using_Hibernate"/>
+			<item value="Employee_Management_System_By_Using_Hibernate"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArtifactPage">
+		<list key="groupId">
+			<item value="org.jsp"/>
+		</list>
+		<list key="name">
+		</list>
+		<list key="artifactId">
+			<item value="Student_Management_System_Hibernate"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+		<list key="ciManagementUrl">
+		</list>
+		<list key="ciManagementSystem">
+		</list>
+		<list key="issueManagementSystem">
+		</list>
+		<list key="issueManagementUrl">
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+</section>

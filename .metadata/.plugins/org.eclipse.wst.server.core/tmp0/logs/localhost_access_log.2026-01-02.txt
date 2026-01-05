@@ -1,0 +1,3 @@
+127.0.0.1 - - [02/Jan/2026:22:32:07 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [02/Jan/2026:22:32:10 +0530] "GET /Student_Management_System_Hibernate/WEB-INF/classes/org/jsp/dto/Student.java HTTP/1.1" 404 683
+0:0:0:0:0:0:0:1 - - [02/Jan/2026:22:32:10 +0530] "GET /favicon.ico HTTP/1.1" 404 763

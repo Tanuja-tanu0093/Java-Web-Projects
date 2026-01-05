@@ -1,0 +1,52 @@
+package org.admin_dto;
+public class Admin {
+	
+	
+	private String adminname;
+	private String adminemailid;
+	private String adminpassword;
+	private long adminphonenumber;
+
+	public Admin()
+	{
+		
+	}
+	public Admin(String adminname, String adminemailid, String adminpassword, long adminphonenumber) {
+		super();
+		this.adminname = adminname;
+		this.adminemailid = adminemailid;
+		this.adminpassword = adminpassword;
+		this.adminphonenumber = adminphonenumber;
+	}
+	public String getAdminname() {
+		return adminname;
+	}
+	public void setAdminname(String adminname) {
+		this.adminname = adminname;
+	}
+	public String getAdminemailid() {
+		return adminemailid;
+	}
+	public void setAdminemailid(String adminemailid) {
+		this.adminemailid = adminemailid;
+	}
+	public String getAdminpassword() {
+		return adminpassword;
+	}
+	public void setAdminpassword(String adminpassword) {
+		this.adminpassword = adminpassword;
+	}
+	public long getAdminphonenumber() {
+		return adminphonenumber;
+	}
+	public void setAdminphonenumber(long adminphonenumber) {
+		this.adminphonenumber = adminphonenumber;
+	}
+	@Override
+	public String toString() {
+		return "Admin [adminname=" + adminname + ", adminemailid=" + adminemailid + ", adminpassword=" + adminpassword
+				+ ", adminphonenumber=" + adminphonenumber + "]";
+	}
+	
+
+}

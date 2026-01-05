@@ -1,0 +1,41 @@
+package org.admin_controller;
+
+import java.io.IOException;
+import java.io.PrintWriter;
+
+import javax.servlet.ServletException;
+import javax.servlet.http.HttpServlet;
+import javax.servlet.http.HttpServletRequest;
+import javax.servlet.http.HttpServletResponse;
+
+public class AdminSignupServlet  extends HttpServlet{
+
+	@Override
+	protected void doPost(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
+	   
+		PrintWriter out=response.getWriter();
+		
+		String name=request.getParameter("name");
+		if(name!=null)
+		{
+			out.println("<h1> Hello "+name+" Welcome to Login Page");
+			out.println("<html>");
+			out.println("<head>");
+			out.println("<label>Enter Email</label>");
+			out.println("<input type='email' placeholder='Enter Your Email' name='email'");
+			out.println("<label>Enter Email</label>");
+			out.println("<br>");
+			out.println("<input type='password' placeholder='Enter Your Password' name='password'");
+			out.println("<br/>");
+			out.println("<input type='submit' value='Login'>");
+			out.println("&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;");
+			out.println("<input type='reset' value='Cancel'");
+			
+			
+		}
+	     
+	}
+	
+	
+
+}

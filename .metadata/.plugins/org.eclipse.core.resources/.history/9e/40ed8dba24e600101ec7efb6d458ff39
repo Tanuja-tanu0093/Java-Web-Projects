@@ -1,0 +1,39 @@
+package org.admin_dao;
+
+import javax.persistence.EntityManager;
+import javax.persistence.EntityManagerFactory;
+import javax.persistence.EntityTransaction;
+import javax.persistence.Persistence;
+
+import com.UserInformation;
+
+public class AdminDAO {
+
+	public static void main(String[] args) {
+
+		
+		// 1)Load the persistence.xml file
+		EntityManagerFactory emf = Persistence.createEntityManagerFactory("library_management_system_using_hibernate_jsp_servlets");
+		// 2)Establishing the connection
+		// 3)Create platform
+		EntityManager em = emf.createEntityManager();
+		// System.out.println(em);
+		// System.out.println(em.getProperties());
+
+		// 4)Begin the transaction
+
+		EntityTransaction transaction = em.getTransaction();
+		transaction.begin();
+		// 5)Perform all the operations
+
+		em.persist(userInformation);
+
+		// 6)Committing the transaction
+
+		transaction.commit();
+
+	}
+
+	}
+
+}

@@ -1,0 +1,5 @@
+package org.admin_dto;
+
+public class Admin {
+
+}

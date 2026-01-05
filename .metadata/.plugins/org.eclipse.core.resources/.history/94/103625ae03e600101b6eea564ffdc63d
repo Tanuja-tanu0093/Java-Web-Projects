@@ -1,0 +1,34 @@
+package org.admin_service;
+
+public class AdminService {
+//email id validation
+	public static String validationOfAdminEmailId(String adminEmailId) {
+		if ((adminEmailId != null) && (adminEmailId.contains("@gmail.com") || adminEmailId.contains("@yahoo.com")
+				|| adminEmailId.contains("@outlook.com")))
+		{
+			return adminEmailId;
+		} else {
+			return null;
+		}
+
+	}
+	
+	//Name validation
+	
+	public static boolean validationOfAdminName(String adminName)
+	{
+		boolean nameIsValid=true;
+		for(int i=0;i<=adminName.length()-1;i++)
+		{
+			char ch=adminName.charAt(i);
+			if(!Character.isAlphabetic(ch)  || adminName==null)
+			{
+				nameIsValid=false; 
+			}
+			
+		}
+		return nameIsValid;
+	}
+	
+
+}

@@ -1,0 +1,17 @@
+package org.admin_service;
+
+public class AdminService {
+
+	public static String validationOfEmailId(String adminEmailId) {
+		if (  ( adminEmailId!=null)&& (adminEmailId.contains("@gmail.com") || adminEmailId.contains("@yahoo.com")
+				|| adminEmailId.contains("@outlook.com") ))
+
+		{
+			return adminEmailId;
+		} else {
+			return null;
+		}
+
+	}
+
+}

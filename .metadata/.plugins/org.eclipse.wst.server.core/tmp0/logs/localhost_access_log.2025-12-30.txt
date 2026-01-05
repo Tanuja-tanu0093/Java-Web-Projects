@@ -1,0 +1,5 @@
+127.0.0.1 - - [30/Dec/2025:21:58:37 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [30/Dec/2025:21:58:51 +0530] "GET /Library_Management_System_JSP_Hibernate/adminsignup.jsp HTTP/1.1" 200 633
+0:0:0:0:0:0:0:1 - - [30/Dec/2025:21:58:51 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+0:0:0:0:0:0:0:1 - - [30/Dec/2025:21:59:30 +0530] "POST /Library_Management_System_JSP_Hibernate/admindetails.jsp HTTP/1.1" 404 747
+0:0:0:0:0:0:0:1 - - [30/Dec/2025:22:10:48 +0530] "GET /Library_Management_System_JSP_Hibernate/admin/adminsignup.jsp HTTP/1.1" 200 629
